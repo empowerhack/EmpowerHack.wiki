@@ -1,4 +1,4 @@
-Welcome to the EmpowerHack wiki!
+Welcome to the EmpowerHack wiki! [What is EmpowerHack](https://github.com/empowerhack/EmpowerHack/wiki/What-is-EmpowerHack)
 
 ### Meetings
 
