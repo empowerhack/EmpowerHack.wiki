@@ -23,4 +23,6 @@ Informal discussion around improving EmpowerHack
 
 ### Discussion topics
 
-### Actions
+### Actions & by who
+
+* ...
