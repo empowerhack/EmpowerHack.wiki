@@ -23,6 +23,20 @@ Informal discussion around improving EmpowerHack
 
 ### Discussion topics
 
+* Wiki - how to organise our information to make on boarding easier & smoother
+* Website v2
+* On boarding
+   * Twitter followers - get automatic message back to join Facebook & Slack (with links)
+   * No activity on Facebook/Slack after X months, follow up
+* Hack EmpowerHack weekend in July/August
+* Regular monthly meetings
+   * Including project meetings & demos
+* Expand core teams
+* What is EmpowerHack, all need to be singing off the same hymn sheet
+* Record & document meetings for people that missed it
+* All tasks for all projects need to be transparent so anyone can pick up and very small (micro task)
+* ...
+
 ### Actions & by who
 
 * ...
