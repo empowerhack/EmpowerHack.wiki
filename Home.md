@@ -10,5 +10,5 @@ Welcome to the EmpowerHack wiki!
 
 | Date | Title |
 | ---- | ----- |
-| Nov 2015 | First Hackathon |
+| Nov 2015 | [First Hackathon](https://github.com/empowerhack/EmpowerHack/wiki/Event-First-Hackathon) |
 | Feb 2016 | Second Hackathon |
