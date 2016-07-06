@@ -2,11 +2,11 @@ _5th July 2016 at Waterloo Station_
 
 ### Participants
 
-* Krissy
-* Andrey
-* Han
-* Kimi
-* Eddie
+* [Krissy](https://github.com/krissy)
+* [Andrey](https://github.com/ahenkels)
+* **Han** what is your GitHub username?
+* [Kimi](https://github.com/atmostat)
+* [Eddie](https://github.com/eddiejaoude)
 
 ### Agenda
 
