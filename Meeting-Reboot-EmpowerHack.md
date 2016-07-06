@@ -40,3 +40,7 @@ Informal discussion around improving EmpowerHack
 ### Actions & by who
 
 * ...
+
+### Photo
+
+![Meeting photo](https://cloud.githubusercontent.com/assets/624760/16608123/a43d5620-4340-11e6-9c72-32b232629759.jpg)
